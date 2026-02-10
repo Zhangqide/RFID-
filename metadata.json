@@ -1,0 +1,7 @@
+{
+  "name": "RFID Stock Finder Pro",
+  "description": "A high-performance PDA application for retail staff to locate specific clothing items using RFID signal strength tracking and AI-assisted inventory search.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
